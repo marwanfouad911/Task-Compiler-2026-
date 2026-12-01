@@ -1,0 +1,136 @@
+	4: reserved word: int
+	4: ID, name= gcd
+	4: (
+	4: reserved word: int
+	4: ID, name= u
+	4: ,
+	4: reserved word: int
+	4: ID, name= v
+	4: )
+	5: {
+	6: reserved word: if
+	6: (
+	6: ID, name= v
+	6: ==
+	6: NUM, val= 0
+	6: )
+	6: reserved word: return
+	6: ID, name= u
+	6: ;
+	7: reserved word: else
+	7: reserved word: return
+	7: ID, name= gcd
+	7: (
+	7: ID, name= v
+	7: ,
+	7: ID, name= u
+	7: -
+	7: ID, name= v
+	7: /
+	7: ID, name= v
+	7: *
+	7: ID, name= v
+	7: )
+	7: ;
+	8: }
+	10: reserved word: void
+	10: ID, name= main
+	10: (
+	10: reserved word: void
+	10: )
+	11: {
+	12: reserved word: int
+	12: ID, name= x
+	12: [
+	12: NUM, val= 10
+	12: ]
+	12: ;
+	13: reserved word: int
+	13: ID, name= i
+	13: ;
+	14: reserved word: int
+	14: ID, name= y
+	14: ;
+	15: ID, name= i
+	15: =
+	15: NUM, val= 0
+	15: ;
+	16: reserved word: while
+	16: (
+	16: ID, name= i
+	16: <
+	16: NUM, val= 10
+	16: )
+	17: {
+	18: ID, name= x
+	18: [
+	18: ID, name= i
+	18: ]
+	18: =
+	18: ID, name= i
+	18: *
+	18: NUM, val= 2
+	18: +
+	18: NUM, val= 1
+	18: ;
+	19: ID, name= i
+	19: =
+	19: ID, name= i
+	19: +
+	19: NUM, val= 1
+	19: ;
+	20: }
+	21: ID, name= y
+	21: =
+	21: ID, name= x
+	21: [
+	21: NUM, val= 3
+	21: ]
+	21: ;
+	22: reserved word: if
+	22: (
+	22: ID, name= y
+	22: >=
+	22: NUM, val= 5
+	22: )
+	23: ID, name= y
+	23: =
+	23: ID, name= gcd
+	23: (
+	23: ID, name= y
+	23: ,
+	23: NUM, val= 5
+	23: )
+	23: ;
+	24: reserved word: if
+	24: (
+	24: ID, name= y
+	24: !=
+	24: NUM, val= 0
+	24: )
+	25: ID, name= y
+	25: =
+	25: ID, name= y
+	25: -
+	25: NUM, val= 1
+	25: ;
+	26: reserved word: if
+	26: (
+	26: ID, name= y
+	26: <=
+	26: NUM, val= 2
+	26: )
+	27: ID, name= y
+	27: =
+	27: NUM, val= 2
+	27: ;
+	28: reserved word: if
+	28: (
+	28: ID, name= y
+	28: >
+	28: NUM, val= 1
+	28: )
+	29: reserved word: return
+	29: ;
+	30: }
+	31: EOF
